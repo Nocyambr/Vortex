@@ -37,6 +37,7 @@
 }
 
 .notificacoes{
+    position: relative;
     background: transparent;
     border:none;
     color: #94a3d8;
@@ -44,6 +45,23 @@
     display: flex;
     align-items: center;
     transition: color 0.2s;
+}
+
+.notif-count{
+    position: absolute;
+    top: -6px;
+    right: -7px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: #7c3aed;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .notificacoes:hover{

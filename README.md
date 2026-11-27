@@ -1,16 +1,32 @@
-# React + Vite
+# Vortex — Catálogo de Jogos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface web desenvolvida durante o curso Técnico em Desenvolvimento de Sistemas (**SENAI**) para explorar um catálogo de jogos com dashboard, filtro por categoria, busca, favoritos persistidos e modal de detalhes.
 
-Currently, two official plugins are available:
+**Site publicado:** https://nocyambr.github.io/Vortex/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- **Dashboard com resumo** (total de jogos no catálogo, favoritos salvos, jogados recentemente e horas estimadas).
+- **Catálogo filtrável** por barra de busca e botões de categoria (`Ação`, `RPG`, `Estratégia`, `Aventura`, `FPS`, `Indie`, etc.).
+- **Favoritos e histórico persistidos** automaticamente no `localStorage`.
+- **Modal de detalhes** com informações de nota, jogadores e duração média, além do botão `INICIAR JOGADA` e notificações via `react-toastify`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias
 
-## Expanding the ESLint configuration
+- React 19
+- Vite
+- Lucide React
+- React Toastify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como executar localmente
+
+```bash
+npm install
+npm run dev
+```
+
+Para gerar o build de produção:
+
+```bash
+npm run build
+```
